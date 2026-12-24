@@ -9,4 +9,4 @@ streamlit
 openpyxl 
 xgboost
 imbalanced-learn
-tensorflow
+tensorflow==2.22.0
