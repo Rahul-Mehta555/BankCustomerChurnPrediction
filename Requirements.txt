@@ -1,12 +1,2 @@
-pandas
-numpy
-seaborn
-matplotlib
-scipy
-scikit-learn
-joblib
-streamlit
-openpyxl 
-xgboost
-imbalanced-learn
 tensorflow==2.22.0
+streamlit
