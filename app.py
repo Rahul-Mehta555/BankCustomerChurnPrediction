@@ -1,3 +1,17 @@
+import sys
+import streamlit as st
+
+st.write("Python Version:", sys.version)
+
+import importlib.util
+
+st.write(
+    "TensorFlow Available:",
+    importlib.util.find_spec("tensorflow") is not None
+)
+
+import tensorflow as tf
+
 from pathlib import Path
 import pickle
 
