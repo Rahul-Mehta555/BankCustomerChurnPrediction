@@ -9,7 +9,7 @@ import tensorflow as tf
 
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "artifacts" / "churn_model.keras"
+MODEL_PATH = BASE_DIR / "artificats" / "churn_model.keras"
 PREPROCESSING_PATH = BASE_DIR / "artificats" / "churn_preprocessing.pkl"
 
 
